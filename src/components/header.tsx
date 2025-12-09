@@ -10,17 +10,7 @@ export function Header() {
           <Zap className="h-6 w-6 text-primary" />
           <span className="text-xl font-bold font-headline">FocusFlow</span>
         </a>
-        <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
-          <a href="#" className="text-muted-foreground transition-colors hover:text-foreground">
-            Features
-          </a>
-          <a href="#" className="text-muted-foreground transition-colors hover:text-foreground">
-            Pricing
-          </a>
-          <a href="#" className="text-muted-foreground transition-colors hover:text-foreground">
-            About
-          </a>
-        </nav>
+        
         <div className="flex items-center gap-2">
           <Button className="hidden sm:inline-flex">Get Extension</Button>
           <Sheet>
@@ -31,21 +21,12 @@ export function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right">
-              <nav className="grid gap-6 text-lg font-medium mt-8">
+              <div className="grid gap-6 text-lg font-medium mt-8">
                 <a className="flex items-center gap-2 text-lg font-semibold" href="#">
                   <Zap className="h-6 w-6 text-primary" />
                   <span className="font-bold">FocusFlow</span>
                 </a>
-                <a href="#" className="text-muted-foreground hover:text-foreground">
-                  Features
-                </a>
-                <a href="#" className="text-muted-foreground hover:text-foreground">
-                  Pricing
-                </a>
-                <a href="#" className="text-muted-foreground hover:text-foreground">
-                  About
-                </a>
-              </nav>
+              </div>
               <Button className="w-full mt-8">Get Extension</Button>
             </SheetContent>
           </Sheet>
